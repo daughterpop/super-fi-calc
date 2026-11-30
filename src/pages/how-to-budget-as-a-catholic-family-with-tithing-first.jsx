@@ -69,7 +69,7 @@ export default function HowToBudgetAsACatholicFamilyWithTithingFirst() {
         </h2>
         <p className="mb-6">
           Catholic families often have more children than the cultural average. That changes the math on housing, vehicles, food, medical costs, and education. A single-person FIRE spreadsheet will lie to you. Stress-test real expenses. Prefer a conservative surplus estimate. The{' '}
-          <Link to="/calculators" className="text-emerald-700 font-medium hover:underline">FI calculator</Link>{' '}
+          <Link to="/calculators/fi-path" className="text-emerald-700 font-medium hover:underline">FI calculator</Link>{' '}
           is built for these realities — use it.
         </p>
 
@@ -94,7 +94,7 @@ export default function HowToBudgetAsACatholicFamilyWithTithingFirst() {
 
         <p className="not-prose mb-8 flex flex-wrap gap-3">
           <Link
-            to="/calculators"
+            to="/calculators/fi-path"
             className="inline-flex items-center gap-2 px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl transition-colors text-sm sm:text-base shadow-sm"
           >
             Run the FI calculator →

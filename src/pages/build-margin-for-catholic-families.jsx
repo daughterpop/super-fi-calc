@@ -78,7 +78,7 @@ export default function BuildMarginForCatholicFamilies() {
           </li>
           <li>
             <strong>Run the calculator once.</strong> A years-to-FI number is a flashlight, not a prophecy.{' '}
-            <Link to="/calculators" className="text-emerald-700 font-medium hover:underline">Open the FI calculator</Link>.
+            <Link to="/calculators/fi-path" className="text-emerald-700 font-medium hover:underline">Open the FI calculator</Link>.
           </li>
           <li>
             <strong>Pick one lever this month.</strong> Cut one category that does not serve the mission, capture the employer match, or automate a transfer. Consistency beats complexity.
@@ -122,7 +122,7 @@ export default function BuildMarginForCatholicFamilies() {
 
         <p className="not-prose mb-8 flex flex-wrap gap-3">
           <Link
-            to="/calculators"
+            to="/calculators/fi-path"
             className="inline-flex items-center gap-2 px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl transition-colors text-sm sm:text-base shadow-sm"
           >
             Find your FI number →
