@@ -55,6 +55,14 @@ export default function IsDebtASinForCatholics() {
           I would rather pay the debts I already took than invent a new rule that forbids the next ordinary loan. The free hand stays free when the obligations that were freely made are met on time.
         </p>
 
+        <p className="mb-6">
+          Advent is underway. If you are planning how to mark it, Via Salutis has a{" "}
+          <a href="https://www.via-salutis.com/advent" className="text-blue-700 hover:underline font-medium">
+            guide to fasting in Advent
+          </a>
+          .
+        </p>
+
         <p className="text-lg font-medium text-gray-800 mt-10">
           Pay what you contracted. Do not contract what you cannot pay.
         </p>
