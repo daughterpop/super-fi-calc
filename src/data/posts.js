@@ -1,5 +1,15 @@
 const rawPosts = [
   {
+    title: 'Before December 31: A Catholic Household Year-End Checklist',
+    date: 'December 8, 2026',
+    dateSort: '2026-12-08',
+    excerpt: 'Advent is a season of waiting; the tax calendar is not. Finish the year\u2019s giving, capture the full employer match, check the HSA and the emergency fund, and face the balances \u2014 before December 31.',
+    readTime: '4 min read',
+    link: '/blog/before-december-31-catholic-household-year-end-checklist',
+    tags: ['Stewardship', 'Planning', 'Seasonal'],
+    featured: false
+  },
+  {
     title: 'Is Debt a Sin for Catholics?',
     date: 'November 19, 2026',
     dateSort: '2026-11-19',
