@@ -1,5 +1,15 @@
 const rawPosts = [
   {
+    title: 'Should Catholics Tithe on Gross or Net?',
+    date: 'December 10, 2026',
+    dateSort: '2026-12-10',
+    excerpt: 'Neither. The Church requires support according to ability, not a fixed base of gross or net. Households that use a percentage still choose the starting number themselves.',
+    readTime: '4 min read',
+    link: '/blog/should-catholics-tithe-on-gross-or-net',
+    tags: ['Stewardship', 'Tithing', 'Planning'],
+    featured: false
+  },
+  {
     title: 'Before December 31: A Catholic Household Year-End Checklist',
     date: 'December 8, 2026',
     dateSort: '2026-12-08',
@@ -603,5 +613,6 @@ export function getRelatedPosts(currentLink, limit = 3) {
   }
   return related;
 }
+
 
 
