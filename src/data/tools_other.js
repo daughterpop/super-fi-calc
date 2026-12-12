@@ -212,4 +212,26 @@ export const tools_other = [
       'New host bonus of $115 requires first qualifying booking within 180 days. Terms set by Airbnb and subject to change.',
     valueScore: 115,
   },
+  {
+    id: 'ownwell',
+    name: 'Ownwell',
+    category: 'Family & Home',
+    badge: '$20 credit each',
+    headline: 'Appeal your property tax assessment — $20 credit when you sign up',
+    description:
+      'Ownwell reviews your property tax assessment and files an appeal if your home looks overvalued. They work on contingency, so you only pay a fee if they actually lower your bill. Sign up through this referral link and you both get a $20 credit toward that fee — a low-effort way to stop overpaying on the house and free up margin for the family.',
+    perks: [
+      '$20 credit for you (and for us) when you sign up via this referral link',
+      'Contingency fee — no savings, no fee',
+      'They handle the research, paperwork, and appeal deadlines',
+      'Worth checking every year your assessment jumps',
+    ],
+    cta: 'Check Your Assessment — $20 Credit',
+    href: 'https://www.ownwell.com/referral?owl=61E1FZ262',
+    accent: 'emerald',
+    icon: 'building',
+    footnote:
+      'Referral offer: $20 credit applied against Ownwell\'s contingency fee for new customers who sign up via this link. Terms set by Ownwell and subject to change. Affiliate / referral disclosure applies.',
+    valueScore: 20,
+  },
 ];
