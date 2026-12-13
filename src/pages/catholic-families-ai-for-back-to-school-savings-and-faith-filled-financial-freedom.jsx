@@ -9,10 +9,6 @@ export default function CatholicFamiliesAiForBackToSchoolSavingsAndFaithFilledFi
           Catholic Families: AI for Back-to-School Savings and Faith-Filled Financial Freedom
         </h1>
 
-        <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-          Hey everyone,
-        </p>
-
         <p className="text-xl font-semibold text-gray-800 mb-4">
           Back-to-school season is one of the biggest annual cash drains for large Catholic families — and one of the easiest places to reclaim margin for FI.
         </p>
@@ -40,7 +36,7 @@ export default function CatholicFamiliesAiForBackToSchoolSavingsAndFaithFilledFi
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
-          A faith + finance tip for the season
+          Make the shopping trip a family moment
         </h2>
         <p className="mb-6">
           Turn the shopping trip (or online order review) into a short family moment. Thank God for the resources you have, decide together where any savings will go, and remind the kids that money is a tool for building a life of service and freedom — not just more stuff. These small conversations form the next generation of faithful stewards.
@@ -63,7 +59,7 @@ export default function CatholicFamiliesAiForBackToSchoolSavingsAndFaithFilledFi
         </a>
 
         <p className="text-lg font-medium text-gray-800 mt-10">
-          Financial freedom really is for everyone — including your family.
+          A calmer August is worth more than a perfect supply list.
         </p>
 
         <p className="text-gray-700 font-medium mt-6">
