@@ -79,7 +79,7 @@ export const editions = [
         },
       },
     ],
-  },,
+  },
 {
     slug: 'whatever-you-did-for-the-least',
     issue: 10,
