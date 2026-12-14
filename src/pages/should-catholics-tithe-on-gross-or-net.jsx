@@ -28,7 +28,7 @@ export default function ShouldCatholicsTitheOnGrossOrNet() {
           Gross is every dollar earned before taxes, retirement contributions, or insurance. Net is what lands in the account after those withholdings. A household that tithes 10% of gross on a $90,000 salary gives $9,000. The same household tithing 10% of net after $18,000 in taxes and $6,000 in retirement contributions gives $6,600. The difference is $2,400 a year.
         </p>
         <p className="mb-6">
-          I have run both. Gross keeps the number honest when bonuses or side work appear, but it can crowd out the emergency fund or the next mortgage payment when the tax bill is high. Net tracks the cash that is actually available. Either can satisfy the duty in CCC 2043 if the gift is real and the household can still meet its obligations.
+          I have run both. Gross keeps the number honest when bonuses or side work appear, but it can crowd out the <a href="/blog/building-an-emergency-fund-without-neglecting-the-tithe" className="text-blue-700 hover:underline font-medium">emergency fund</a> or the <a href="/blog/extra-100-a-month-on-a-mortgage" className="text-blue-700 hover:underline font-medium">next mortgage payment</a> when the tax bill is high. Net tracks the cash that is actually available. Either can satisfy the duty in CCC 2043 if the gift is real and the household can still meet its obligations.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">

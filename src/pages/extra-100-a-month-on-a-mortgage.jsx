@@ -44,7 +44,7 @@ export default function Extra100AMonthOnAMortgage() {
         </p>
 
         <p className="mb-6">
-          So my order is plain. A household without <a href="/blog/building-an-emergency-fund-without-neglecting-the-tithe" className="text-blue-700 hover:underline font-medium">an emergency fund</a>, or still carrying a credit card balance, should send the $100 there first. Once those are handled and the rate is around 6% or higher, I think the extra mortgage payment is one of the better homes a modest monthly surplus can find: a guaranteed return equal to the rate, with no market risk.
+          So my order is plain. A household without <a href="/blog/building-an-emergency-fund-without-neglecting-the-tithe" className="text-blue-700 hover:underline font-medium">an emergency fund</a>, or still carrying a <a href="/calculators/debt-payoff" className="text-blue-700 hover:underline font-medium">credit card balance</a>, should send the $100 there first. Once those are handled and the rate is around 6% or higher, I think the extra mortgage payment is one of the better homes a modest monthly surplus can find: a guaranteed return equal to the rate, with no market risk.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
@@ -55,7 +55,7 @@ export default function Extra100AMonthOnAMortgage() {
         </p>
 
         <p className="mb-6">
-          Today’s Gospel at Mass asks who the faithful and prudent steward is, and answers with the servant who hands out the food allowance at the proper time (Lk 12:42). I read that as an argument for the order above: the household’s ordinary needs and its cushion come first, and only then the early payoff. St. Paul pushes from the other side when he writes, “Owe no one anything, except to love one another” (Rom 13:8, RSV-CE). He was not writing about 30-year amortization, and I will not pretend he was. But I feel the pull of it every time the mortgage draft clears.
+          The Gospel at Mass asks who the faithful and prudent steward is, and answers with the servant who hands out the food allowance at the proper time (Lk 12:42). I read that as an argument for the order above: the household’s ordinary needs and its cushion come first, and only then the early payoff. St. Paul pushes from the other side when he writes, “Owe no one anything, except to love one another” (Rom 13:8, RSV-CE). He was not writing about 30-year amortization, and I will not pretend he was. But I feel the pull of it every time the mortgage draft clears.
         </p>
 
         <p className="mb-6">
