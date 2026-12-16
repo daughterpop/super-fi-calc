@@ -9,10 +9,6 @@ export default function RaisingFaithFilledKidsWhileBuildingFinancialFreedom() {
           Raising Faith-Filled Kids While Building Financial Freedom: Simple Stewardship That Lasts
         </h1>
 
-        <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-          Hey everyone,
-        </p>
-
         <p className="mb-6">
           Raising kids while chasing Financial Independence can feel like juggling fireballs some days. Between school runs, meal prep, and trying to save for the future, it's easy to wonder if you're doing any of it right. But here's the good news: your faith and your family finances aren't at war—they're on the same team.
         </p>
@@ -29,7 +25,7 @@ export default function RaisingFaithFilledKidsWhileBuildingFinancialFreedom() {
           <li><strong>Pray over big money decisions.</strong> House, cars, investments—we bring the family into the conversation and pray first.</li>
         </ul>
 
-        <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">One quick faith + finance story</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">What our kids saw</h2>
         <p className="mb-6">
           Last year we felt called to tithe more aggressively even while maxing retirement accounts. It looked tight on paper, but God showed up in unexpected ways. Our kids watched us trust, and that lesson is worth more than any 401(k) match.
         </p>
@@ -47,7 +43,7 @@ export default function RaisingFaithFilledKidsWhileBuildingFinancialFreedom() {
         </div>
 
         <p className="text-lg font-medium text-gray-800 mt-10">
-          Financial freedom really is for everyone — including your family.
+          Your kids are watching how you handle money. Make it a lesson worth learning.
         </p>
 
         <p className="text-gray-700 font-medium mt-6">
