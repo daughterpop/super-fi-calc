@@ -109,7 +109,7 @@ for (const fn of ["getEdition", "latestEdition", "adjacentEditions"])
 // issues must fail the build. Issues must run 1..N with no gaps, N must not fall
 // below MIN_LEDGER_ISSUES (raise it when a new issue ships), and every issue
 // needs a /ledger/<slug> entry in public/sitemap.xml.
-const MIN_LEDGER_ISSUES = 9;
+const MIN_LEDGER_ISSUES = 11;
 try {
   const { editions } = await import(pathToFileURL(ledgerPath).href);
   if (!Array.isArray(editions)) bad("ledger.js", "editions must be an array");

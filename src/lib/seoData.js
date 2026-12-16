@@ -100,3 +100,36 @@ export const CALCULATOR_ITEM_LIST = {
     url: `${SITE}/calculators/${c.slug}`,
   })),
 };
+
+// Search-result overrides (2026-12-15): SEO <title> and meta description for
+// posts Google already shows but few people click. Keyed by path. The visible
+// H1, the blog index card and the OG share image keep the post's own title;
+// og:/twitter: title and description follow these values. Titles are used
+// as-is (no " | Via Fidelitatis" suffix) to stay near 50-60 characters.
+export const SEO_OVERRIDES = {
+  '/blog/is-debt-a-sin-for-catholics': {
+    title: 'Is Debt a Sin for Catholics? No. What the Church Teaches',
+    description:
+      "Debt itself is not a sin for Catholics. Borrowing is not the sin; failing to repay is. What the Catechism (CCC 2411–2414) and Romans 13:8 say about loans.",
+  },
+  '/blog/catalog-the-miracles-lessons-from-st-carlo-acutis': {
+    title: 'St. Carlo Acutis and the Eucharistic Miracles Website',
+    description:
+      'St. Carlo Acutis limited video games to one hour a week and built a website of Eucharistic miracles. A lesson on keeping time free for what lasts.',
+  },
+  '/blog/simplicity-frees-the-soul-lessons-from-st-bernard-of-clairvaux': {
+    title: 'Simplicity Frees the Soul: St. Bernard of Clairvaux',
+    description:
+      'St. Bernard of Clairvaux on deliberate simplicity: how real financial margin frees the soul from money worry, so prayer and family can come first.',
+  },
+  '/blog/pay-the-debt-of-justice-lessons-from-st-gregory-the-great': {
+    title: 'St. Gregory the Great: Paying the Debt of Justice',
+    description:
+      'St. Gregory the Great taught that helping those in want pays a debt of justice, not a gift. How a Catholic household can name enough and give the rest.',
+  },
+  '/blog/building-an-emergency-fund-without-neglecting-the-tithe': {
+    title: 'Catholic Emergency Fund: How Much to Save While Tithing',
+    description:
+      "How big should a Catholic family's emergency fund be? Three to six months of essential expenses, tithe included, after a $1,000–$2,000 starter fund.",
+  },
+};

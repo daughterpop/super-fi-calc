@@ -13,6 +13,7 @@ import {
   CALCULATOR_HOWTO,
   CALCULATOR_FAQ,
   CALCULATOR_ITEM_LIST,
+  SEO_OVERRIDES,
 } from '../lib/seoData';
 
 function absoluteUrl(path) {
@@ -109,6 +110,10 @@ export default function RouteSeo() {
     title = `${SITE_NAME} — Faithful FI for Catholic Families`;
     description = 'Practical financial independence tools and stewardship resources for Catholic families.';
   }
+
+  const seoOverride = SEO_OVERRIDES[pathname];
+  if (seoOverride?.title) title = seoOverride.title;
+  if (seoOverride?.description) description = seoOverride.description;
 
   // Social cards: drop the trailing site name (the OG image already shows it).
   const socialTitle = title.replace(new RegExp(` \\| ${SITE_NAME}$`), '');
