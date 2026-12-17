@@ -25,10 +25,10 @@ export default function HowMuchToSaveForCollegePerChild() {
           Start with today’s published cost
         </h2>
         <p className="mb-6">
-          The College Board’s Trends in College Pricing reports the average published in-state tuition and fees at public four-year institutions near $11,610 for 2025–26, with total cost of attendance (including room, board, and books) closer to $28,000–$30,000. Four years at that total is roughly $120,000 in today’s dollars. One-third of that figure is $40,000. That $40,000 is the target I use as a working number for a public university; private schools cost more and scholarships vary.
+          The College Board’s Trends in College Pricing reports the average published in-state tuition and fees at public four-year institutions at $11,950 for 2025–26, with total cost of attendance (including room, board, and books) closer to $28,000–$30,000. Four years at that total is roughly $120,000 in today’s dollars. One-third of that figure is $40,000. That $40,000 is the target I use as a working number for a public university; private schools cost more and scholarships vary.
         </p>
         <p className="mb-6">
-          Say a family of six has a child who is currently two years old. Eighteen years remain until freshman year. If the $40,000 target is left to grow at a modest 6% real return inside a 529 plan, the present value needed today is about $14,000. Spreading that over the remaining 16 years of monthly contributions (stopping at age 18) requires roughly $70 a month. The same child at age ten has only eight years left; the monthly amount rises to about $340 because compound growth has less time to work.
+          Say a family of six has a child who is currently two years old. Sixteen years remain until freshman year. If the $40,000 target is left to grow at a modest 6% real return inside a 529 plan, the present value needed today is about $15,700. Spreading monthly contributions over those 16 years instead requires roughly $125 a month. The same child at age ten has only eight years left; the monthly amount rises to about $340 because compound growth has less time to work.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
