@@ -1,6 +1,7 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Gift, ExternalLink } from 'lucide-react';
 import { getReferral, ROBINHOOD_URL } from '../data/referrals';
+import { goPath } from '../data/goLinks';
 
 export { ROBINHOOD_URL };
 
@@ -82,9 +83,9 @@ export default function SiteHeader({ showReferralStrip = true }) {
               </span>
             </div>
             <a
-              href={referral.href}
+              href={goPath(referral.id)}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored nofollow noopener"
               className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-white text-emerald-800 font-semibold text-sm rounded-lg hover:bg-emerald-50 transition-colors shrink-0"
             >
               {referral.stripCta}

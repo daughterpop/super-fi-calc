@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import BlogPostFooter from '../components/BlogPostFooter';
-import { bookHref, TAN_HOME_URL } from '../data/tanBooks';
+import { bookHref } from '../data/tanBooks';
+import { goPath } from '../data/goLinks';
 
 function BookLink({ title }) {
   return (
@@ -83,9 +84,9 @@ export default function BooksWeKeepInTheHouse() {
         <p className="mb-6">
           That is the shelf. For everything else from TAN,{' '}
           <a
-            href={TAN_HOME_URL}
+            href={goPath('tan-books')}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored nofollow noopener"
             className="font-semibold text-emerald-800 hover:underline"
           >
             browse the catalog

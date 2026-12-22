@@ -32,6 +32,7 @@ import {
 import SiteHeader from '../components/SiteHeader';
 import SiteFooter from '../components/SiteFooter';
 import { tools } from '../data/tools';
+import { goHrefFor } from '../data/goLinks';
 
 /** Coarse groups so mobile filters stay usable (raw tool.category still shown on cards). */
 const GROUP_ORDER = [
@@ -449,9 +450,9 @@ export default function Tools() {
                     </ul>
                     <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
                       <a
-                        href={tool.href}
+                        href={goHrefFor(tool.href)}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="sponsored nofollow noopener"
                         className={`inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3.5 ${a.button} text-white font-semibold rounded-xl transition-all shadow-md hover:shadow-lg text-sm sm:text-base`}
                       >
                         {tool.cta}
@@ -459,9 +460,9 @@ export default function Tools() {
                       </a>
                       {tool.secondaryCta && tool.secondaryHref && (
                         <a
-                          href={tool.secondaryHref}
+                          href={goHrefFor(tool.secondaryHref)}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="sponsored nofollow noopener"
                           className={`inline-flex items-center gap-2 w-full sm:w-auto px-6 py-3.5 border-2 ${a.buttonOutline} bg-white font-semibold rounded-xl transition-all text-sm sm:text-base`}
                         >
                           {tool.secondaryCta}

@@ -1,4 +1,5 @@
 import { Gift, ExternalLink } from 'lucide-react';
+import { goPath } from '../data/goLinks';
 
 /**
  * Soft gradient CTA card driven by a referral object from getReferral().
@@ -20,9 +21,9 @@ export default function ReferralCard({ referral, className = '' }) {
         <p className="text-gray-700 text-sm sm:text-base leading-relaxed">{referral.cardBody}</p>
       </div>
       <a
-        href={referral.href}
+        href={goPath(referral.id)}
         target="_blank"
-        rel="noopener noreferrer"
+        rel="sponsored nofollow noopener"
         className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl transition-colors shrink-0 text-sm sm:text-base w-full sm:w-auto"
       >
         {referral.cardCta}

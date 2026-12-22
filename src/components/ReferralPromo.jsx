@@ -1,5 +1,6 @@
 import { ArrowRight, TrendingUp } from 'lucide-react';
 import { getReferral } from '../data/referrals';
+import { goPath } from '../data/goLinks';
 
 /**
  * Compact green promo used inside the calculator wizard / results.
@@ -18,9 +19,9 @@ export default function ReferralPromo({ slot = 4, pool = 'investing' }) {
           <h3 className="text-base sm:text-lg font-bold text-gray-900 mb-1">{referral.cardEyebrow}</h3>
           <p className="text-sm text-gray-600 mb-3 sm:mb-4">{referral.cardBody}</p>
           <a
-            href={referral.href}
+            href={goPath(referral.id)}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored nofollow noopener"
             className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-all shadow-md hover:shadow-lg text-sm sm:text-base"
           >
             {referral.cardCta}
