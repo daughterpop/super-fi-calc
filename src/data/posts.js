@@ -1,5 +1,15 @@
 const rawPosts = [
   {
+    title: 'What Is the True Cost of Owning a Minivan?',
+    date: 'December 24, 2026',
+    dateSort: '2026-12-24',
+    excerpt: 'It is the sticker price plus five years of depreciation, fuel, insurance, maintenance, and financing. On a 2025 Honda Odyssey EX-L, Edmunds lists that five-year total at $47,695.',
+    readTime: '4 min read',
+    link: '/blog/true-cost-of-owning-a-minivan',
+    tags: ['Stewardship', 'Planning', 'Vehicles'],
+    featured: false
+  },
+  {
     title: '401k Match or Pay Off Debt First?',
     date: 'December 22, 2026',
     dateSort: '2026-12-22',
