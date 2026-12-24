@@ -1,6 +1,7 @@
 import { ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { getReferral } from '../../data/referrals';
+import { goPath } from '../../data/goLinks';
 
 /**
  * Light, contextual affiliate CTA under a calculator.
@@ -19,9 +20,9 @@ export default function SoftSellNudge({ pool = 'all', slot = 2, hint }) {
       <p className="text-sm text-gray-700 mb-3">{ref.cardBody}</p>
       <div className="flex flex-wrap items-center gap-3">
         <a
-          href={ref.href}
+          href={goPath(ref.id)}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="sponsored nofollow noopener"
           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition-colors"
         >
           {ref.cardCta}

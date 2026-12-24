@@ -107,6 +107,16 @@ export default function HowToBudgetAsACatholicFamilyWithTithingFirst() {
           </Link>
         </p>
 
+        <div className="not-prose my-8 rounded-2xl border border-emerald-200 bg-white p-5 sm:p-6">
+          <p className="text-base font-semibold text-gray-900 mb-2">Put the tithe first in your budget.</p>
+          <p className="text-sm text-gray-700 mb-3">
+            Get the free Tithe-First Budget Worksheet: a one-page plan that gives first.
+          </p>
+          <a href="#worksheet" className="text-emerald-700 font-semibold hover:underline">
+            Get the worksheet →
+          </a>
+        </div>
+
         <p className="text-lg font-medium text-gray-800 mt-10">
           Give first. Protect the household. Build the surplus that serves love.
         </p>

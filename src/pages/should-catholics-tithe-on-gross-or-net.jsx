@@ -40,6 +40,23 @@ export default function ShouldCatholicsTitheOnGrossOrNet() {
         <p className="mb-6">
           The number that survives the month is the one that counts. A smaller gift from net that is paid every payday is better stewardship than a larger number from gross that is revised downward when the car needs tires.
         </p>
+        <p className="mb-6">
+          If it helps to see the gift beside the rest of the month, some households track the budget in{' '}
+          <a href="/go/monarch" rel="sponsored nofollow noopener" className="text-blue-700 hover:underline font-medium">Monarch</a>
+          {' '}or set giving aside through{' '}
+          <a href="/go/daffy" rel="sponsored nofollow noopener" className="text-blue-700 hover:underline font-medium">Daffy</a>
+          . Those are referral links; the worksheet below is the simpler first step.
+        </p>
+
+        <div className="not-prose my-8 rounded-2xl border border-emerald-200 bg-white p-5 sm:p-6">
+          <p className="text-base font-semibold text-gray-900 mb-2">Put the tithe first in your budget.</p>
+          <p className="text-sm text-gray-700 mb-3">
+            Get the free Tithe-First Budget Worksheet: a one-page plan that gives first.
+          </p>
+          <a href="#worksheet" className="text-emerald-700 font-semibold hover:underline">
+            Get the worksheet →
+          </a>
+        </div>
 
         <p className="text-lg font-medium text-gray-800 mt-10">
           Ability is measured by what remains after the gift, not by the line on the paystub you started from.

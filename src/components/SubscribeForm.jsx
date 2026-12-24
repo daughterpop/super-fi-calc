@@ -103,7 +103,7 @@ export default function SubscribeForm() {
   };
 
   return (
-    <div className="mt-8 sm:mt-12 p-6 sm:p-8 bg-white rounded-2xl shadow-md max-w-md mx-auto text-center w-full">
+    <div id="worksheet" className="mt-8 sm:mt-12 p-6 sm:p-8 bg-white rounded-2xl shadow-md max-w-md mx-auto text-center w-full">
       <h2 className="text-2xl sm:text-3xl font-bold mb-3">Get the free Tithe-First Budget Worksheet</h2>
       <p className="text-gray-600 mb-6 text-sm sm:text-base">
         A one-page plan that puts first fruits first. You’ll also get The Ledger on Sunday.

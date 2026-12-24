@@ -54,6 +54,11 @@ export default function IsDebtASinForCatholics() {
         <p className="mb-6">
           I would rather pay the debts I already took than invent a new rule that forbids the next ordinary loan. The free hand stays free when the obligations that were freely made are met on time.
         </p>
+        <p className="mb-6">
+          If a shared view of the balances would make the next payment easier to keep, some households track payoff progress in{' '}
+          <a href="/go/monarch" rel="sponsored nofollow noopener" className="text-blue-700 hover:underline font-medium">Monarch</a>
+          {' '}(referral link).
+        </p>
 
         <p className="text-lg font-medium text-gray-800 mt-10">
           Pay what you contracted. Do not contract what you cannot pay.

@@ -18,5 +18,14 @@
     { "source": "/subscribe{/}?", "destination": "/app-shell.html" },
     { "source": "/faq{/}?", "destination": "/app-shell.html" },
     { "source": "/contact{/}?", "destination": "/app-shell.html" }
+  ],
+  "headers": [
+    {
+      "source": "/go/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    }
   ]
 }

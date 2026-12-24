@@ -132,4 +132,9 @@ export const SEO_OVERRIDES = {
     description:
       "How big should a Catholic family's emergency fund be? Three to six months of essential expenses, tithe included, after a $1,000–$2,000 starter fund.",
   },
+  '/blog/should-catholics-tithe-on-gross-or-net': {
+    title: 'Catholic Church Tithing: How Much to Tithe, Gross or Net?',
+    description:
+      'How much should a Catholic tithe? No fixed 10% is required; give according to your means (CCC 2043). Gross vs. net, with an example and a free worksheet.',
+  },
 };

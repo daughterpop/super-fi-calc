@@ -1,9 +1,12 @@
 import { bookHref } from '../data/tanBooks';
+import { goHrefFor, goSlugForHref } from '../data/goLinks';
 
 /** One-title TAN rec. Links the title to that book's product page with tracking. */
 export default function FurtherReading({ title, note, href }) {
   if (!title || !note) return null;
-  const link = href || bookHref(title);
+  const raw = href || bookHref(title);
+  const link = goHrefFor(raw);
+  const tracked = Boolean(goSlugForHref(raw));
 
   return (
     <div className="not-prose my-8 rounded-2xl border border-emerald-100 bg-white p-5">
@@ -14,7 +17,7 @@ export default function FurtherReading({ title, note, href }) {
         <a
           href={link}
           target="_blank"
-          rel="noopener noreferrer"
+          rel={tracked ? 'sponsored nofollow noopener' : 'noopener noreferrer'}
           className="font-semibold text-emerald-800 hover:text-emerald-900 underline underline-offset-2"
         >
           {title}

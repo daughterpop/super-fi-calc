@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/check-content.mjs && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/check-content.mjs && vite build && node scripts/prerender.mjs && node scripts/build-go-pages.mjs",
     "check-content": "node scripts/check-content.mjs",
     "prerender": "node scripts/prerender.mjs",
     "prerender-og": "node scripts/prerender-og.mjs",

@@ -1,5 +1,6 @@
 import { BookOpen } from 'lucide-react';
-import { FAVORITE_BOOKS, TAN_HOME_URL } from '../data/tanBooks';
+import { FAVORITE_BOOKS } from '../data/tanBooks';
+import { goPath } from '../data/goLinks';
 
 /** Household library strip — each chip goes to that book's TAN page with tracking. */
 export default function FavoriteBooksStrip({ className = '' }) {
@@ -23,7 +24,7 @@ export default function FavoriteBooksStrip({ className = '' }) {
             key={book.title}
             href={book.href}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored nofollow noopener"
             className="px-3 py-1.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-800 border border-emerald-100 hover:border-emerald-300 hover:bg-emerald-100 transition-colors"
           >
             {book.title}
@@ -31,9 +32,9 @@ export default function FavoriteBooksStrip({ className = '' }) {
         ))}
       </div>
       <a
-        href={TAN_HOME_URL}
+        href={goPath('tan-books')}
         target="_blank"
-        rel="noopener noreferrer"
+        rel="sponsored nofollow noopener"
         className="inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-900"
       >
         Browse all TAN Books →

@@ -68,6 +68,11 @@ export default function CatalogTheMiraclesLessonsFromStCarloAcutis() {
         <p className="mb-6">
           Carlo closed the game when the hour ended. The list of miracles kept growing because the machine was still free. The highway does not require a new device. It requires that something smaller is refused so the screen can stay open for what lasts.
         </p>
+        <p className="mb-6">
+          If the free hour is for reading rather than another download, the household shelf can start with{' '}
+          <a href="/go/tan-books" rel="sponsored nofollow noopener" className="text-blue-700 hover:underline font-medium">TAN Books</a>
+          {' '}(affiliate link).
+        </p>
 
         <p className="text-lg font-medium text-gray-800 mt-10">
           Close the game while the computer can still do the work.

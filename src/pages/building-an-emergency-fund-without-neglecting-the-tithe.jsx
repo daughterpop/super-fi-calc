@@ -67,7 +67,11 @@ export default function BuildingAnEmergencyFundWithoutNeglectingTheTithe() {
           does that multiplication for your own household.
         </p>
         <p className="mb-6">
-          Keep the fund in a high-yield savings account that is separate from daily checking. It should be accessible within a day or two, not locked in long-term investments.
+          Keep the fund in a high-yield savings account that is separate from daily checking. It should be accessible within a day or two, not locked in long-term investments. Some households park that cash in a{' '}
+          <a href="/go/wealthfront" rel="sponsored nofollow noopener" className="text-emerald-700 font-medium hover:underline">Wealthfront Cash Account</a>
+          {' '}or watch the balance in{' '}
+          <a href="/go/monarch" rel="sponsored nofollow noopener" className="text-emerald-700 font-medium hover:underline">Monarch</a>
+          {' '}(referral links).
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
