@@ -1,1 +1,1 @@
-$(cat /tmp/ledger_new.js)
+PLACEHOLDER_TO_BE_REPLACED
