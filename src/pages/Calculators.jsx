@@ -71,7 +71,8 @@ export default function Calculators() {
     {
       q: 'Are the state 529 tax numbers exact?',
       a: 'They are illustrative planning figures. Caps, credits, parity rules, and income limits change — confirm with your plan and tax preparer before filing.',
-      link: null,
+      link: '/blog/how-much-to-save-for-college-per-child',
+      linkLabel: 'How much to save for college per child',
     },
     {
       q: 'Do bonus and card calculators encourage debt?',
