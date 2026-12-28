@@ -9,10 +9,6 @@ export default function TreatYourFiJourneyLikeAPilgrimageLessonsFromStJamesForCa
           Treat Your FI Journey Like a Pilgrimage: Lessons from St. James for Catholic Families
         </h1>
 
-        <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-          Hey everyone,
-        </p>
-
         <p className="text-xl font-semibold text-gray-800 mb-4">
           Today is the Feast of St. James the Greater — the apostle who became the patron of pilgrims.
         </p>
@@ -40,7 +36,7 @@ export default function TreatYourFiJourneyLikeAPilgrimageLessonsFromStJamesForCa
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
-          A quick faith + finance tip
+          A five-minute pilgrim check-in
         </h2>
         <p className="mb-6">
           This week, try a short “pilgrim check-in” with your spouse or older kids after dinner. Light a candle, thank God for the provision of the past week, name one small win (even if it was just skipping an impulse buy), and decide together on the next tiny step. Five minutes is enough. It keeps the destination alive and the family united on the road.
@@ -63,7 +59,7 @@ export default function TreatYourFiJourneyLikeAPilgrimageLessonsFromStJamesForCa
         </a>
 
         <p className="text-lg font-medium text-gray-800 mt-10">
-          Financial freedom really is for everyone — including your family.
+          Walk steadily. You’ll get there.
         </p>
 
         <p className="text-gray-700 font-medium mt-6">

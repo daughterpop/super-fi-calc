@@ -9,10 +9,6 @@ export default function AiMealPlanningForCatholicFamiliesStretchTheBudgetAndAcce
           AI Meal Planning for Catholic Families: Stretch the Budget and Accelerate FI
         </h1>
 
-        <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-          Hey everyone,
-        </p>
-
         <p className="text-xl font-semibold text-gray-800 mb-4">
           The grocery bill is one of the biggest levers most Catholic families can pull right now.
         </p>
@@ -40,10 +36,10 @@ export default function AiMealPlanningForCatholicFamiliesStretchTheBudgetAndAcce
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
-          A quick faith + finance tip
+          A Sunday practice
         </h2>
         <p className="mb-6">
-          Here’s a practice worth trying in your own home: a Sunday evening “stewardship supper.” After Mass, review the coming week’s meal plan together, thank God for the food, and decide together where the savings will go that month — more to the kids’ college accounts, a little extra to the parish, or the investment account. This is a suggestion, not a story about some other family. But the principle is sound: kids who help plan the week see money and faith working side by side, and that’s the exact habit that leads to long-term freedom.
+          Here’s a practice worth trying in your own home: a Sunday evening “stewardship supper.” After Mass, review the coming week’s meal plan together, thank God for the food, and decide together where the savings will go that month — more to the kids’ college accounts, a little extra to the parish, or the investment account. But the principle is sound: kids who help plan the week see money and faith working side by side, and that’s the exact habit that leads to long-term freedom.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
@@ -63,7 +59,7 @@ export default function AiMealPlanningForCatholicFamiliesStretchTheBudgetAndAcce
         </a>
 
         <p className="text-lg font-medium text-gray-800 mt-10">
-          Financial freedom really is for everyone — including your family.
+          Feed the family well, spend less doing it, and put the difference to work.
         </p>
 
         <p className="text-gray-700 font-medium mt-6">
