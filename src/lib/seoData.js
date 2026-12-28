@@ -137,4 +137,19 @@ export const SEO_OVERRIDES = {
     description:
       'How much should a Catholic tithe? No fixed 10% is required; give according to your means (CCC 2043). Gross vs. net, with an example and a free worksheet.',
   },
+  '/blog/how-much-to-save-for-college-per-child': {
+    title: 'How Much to Save for College per Child? A Catholic Target',
+    description:
+      'Save roughly one-third of a public four-year degree per child, scaled to the child’s current age, with the tithe and emergency fund kept first.',
+  },
+  '/blog/401k-match-or-pay-off-debt-first': {
+    title: '401k Match or Pay Off Debt First? Take the Match',
+    description:
+      'Take the employer match first: it is an immediate, guaranteed return that almost no ordinary debt rate can beat. Then attack high-rate balances.',
+  },
+  '/blog/true-cost-of-owning-a-minivan': {
+    title: 'What Is the True Cost of Owning a Minivan?',
+    description:
+      'The true cost of a minivan is the sticker price plus depreciation, fuel, insurance, maintenance, and financing — not just the monthly payment.',
+  },
 };

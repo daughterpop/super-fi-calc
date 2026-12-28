@@ -38,7 +38,7 @@ export default function Four01kMatchOrPayOffDebtFirst() {
           A balance above roughly 15–18 percent can outrun a 50 percent match once the contribution is already large enough to claim the full match. At that point the order reverses for the surplus dollars only. The match itself is still taken first; the remaining cash then attacks the high-rate balance. The Catechism treats a freely contracted debt as a demand of commutative justice that must be met (CCC 2411), yet it does not require a household to forgo a guaranteed return in order to accelerate a low-rate loan. The free hand stays free when the match is captured and the contracted payments remain current.
         </p>
         <p className="mb-6">
-          I would rather receive the employer’s money and keep the scheduled debt payments than invent a rule that turns down an instant 50 percent return in order to finish a 6 percent mortgage three months earlier. The match is the one raise that does not require a performance review.
+          I would rather receive the employer’s money and keep the <a href="/blog/is-debt-a-sin-for-catholics" className="text-blue-700 hover:underline font-medium">scheduled debt payments</a> than invent a rule that turns down an instant 50 percent return in order to finish a 6 percent mortgage three months earlier. The match is the one raise that does not require a performance review.
         </p>
 
         <BlogPostFooter />
