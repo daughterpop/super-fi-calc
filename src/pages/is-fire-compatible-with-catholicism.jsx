@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import BlogPostFooter from '../components/BlogPostFooter';
+import GuideToolsWeUse from '../components/GuideToolsWeUse';
 
 export default function IsFireCompatibleWithCatholicism() {
   return (
@@ -114,6 +115,8 @@ export default function IsFireCompatibleWithCatholicism() {
           The tools can serve. The goal must remain fidelity.
         </p>
         <p className="text-gray-700 font-medium mt-6">– Dustin</p>
+
+        <GuideToolsWeUse partnerIds={['monarch', 'wealthfront']} />
 
         <BlogPostFooter />
       </div>

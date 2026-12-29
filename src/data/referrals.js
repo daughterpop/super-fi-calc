@@ -314,15 +314,18 @@ function dayOfYear(d = new Date()) {
   return Math.floor((d - start) / 86400000);
 }
 
+/** Never rotate these onto blog footers (prediction markets, crypto, etc.). */
+export const ROTATING_CARD_EXCLUDED_IDS = new Set(['kalshi', 'gemini-cc']);
+
 export function getReferral({ slot = 0, pool = 'all' } = {}) {
-  let list = REFERRALS;
+  let list = REFERRALS.filter((r) => !ROTATING_CARD_EXCLUDED_IDS.has(r.id));
   if (pool === 'banner') {
-    list = REFERRALS.filter((r) => r.inBanner);
+    list = list.filter((r) => r.inBanner);
   } else if (pool !== 'all') {
-    list = REFERRALS.filter((r) => r.categories.includes(pool));
+    list = list.filter((r) => r.categories.includes(pool));
   }
-  if (list.length === 0) list = REFERRALS.filter((r) => r.inBanner);
-  if (list.length === 0) list = REFERRALS;
+  if (list.length === 0) list = REFERRALS.filter((r) => r.inBanner && !ROTATING_CARD_EXCLUDED_IDS.has(r.id));
+  if (list.length === 0) list = REFERRALS.filter((r) => !ROTATING_CARD_EXCLUDED_IDS.has(r.id));
   const idx = (dayOfYear() + slot) % list.length;
   return list[idx];
 }
