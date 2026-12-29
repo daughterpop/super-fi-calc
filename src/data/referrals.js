@@ -101,19 +101,6 @@ export const REFERRALS = [
     href: 'https://www.amazon.com/dp/BT00LN946S?externalReferenceId=c404395c-ab3c-4b14-b637-54046a347ee6',
   },
   {
-    id: 'marriott-bonvoy',
-    categories: ['investing', 'household'],
-    inBanner: false,
-    stripHeadline: '125k pts + free night',
-    stripSub: ' — Marriott Bonvoy Boundless after $3k spend',
-    stripCta: 'Choose a card',
-    cardEyebrow: 'Travel rewards for the family',
-    cardBody:
-      'Chase Marriott Bonvoy cards: Boundless offers 125,000 bonus points + a Free Night Award (up to 50k pts) after $3,000 spend in 3 months. Bold is $0 annual fee with 60k points. Pick the card that fits — we both earn if you\'re approved.',
-    cardCta: 'Apply for Marriott Bonvoy',
-    href: 'https://www.referyourchasecard.com/252v/4CYRWB2LIZ',
-  },
-  {
     id: 'rakuten-amex',
     categories: ['investing', 'household'],
     inBanner: false,
