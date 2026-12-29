@@ -38,19 +38,8 @@ export default function MarriottBonvoyTravelRewardsForCatholicFamilies() {
           <Link to="/blog/triple-savings-online-purchases" className="text-emerald-700 font-medium hover:underline">Triple Savings on Online Purchases</Link>.
         </p>
 
-        <p className="not-prose mb-8">
-          <a
-            href="https://www.referyourchasecard.com/252v/4CYRWB2LIZ"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl transition-colors text-sm sm:text-base shadow-sm"
-          >
-            Apply for Marriott Bonvoy →
-          </a>
-        </p>
-
         <p className="mb-6 text-sm text-gray-600">
-          This is a referral link. If you are approved, the site may earn a commission at no extra cost to you. Offers, rates, and fees change; read Chase's current terms. This is not credit advice.
+          Offers, rates, and fees change; read Chase's current terms. This is not credit advice.
         </p>
 
         <p className="not-prose mb-8 flex flex-wrap gap-3">
