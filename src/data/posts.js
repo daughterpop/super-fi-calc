@@ -1,5 +1,15 @@
 const rawPosts = [
   {
+    title: 'Is Refinancing for 1% Worth It?',
+    date: 'December 29, 2026',
+    dateSort: '2026-12-29',
+    excerpt: 'Only if the monthly savings cover the closing costs before you sell or refinance again. On a $300,000 balance dropping from 7% to 6%, the break-even is about 11 months at LodeStar’s 2025 average of $2,207.',
+    readTime: '4 min read',
+    link: '/blog/is-refinancing-for-1-worth-it',
+    tags: ['Stewardship', 'Planning', 'Debt'],
+    featured: false
+  },
+  {
     title: 'What Is the True Cost of Owning a Minivan?',
     date: 'December 24, 2026',
     dateSort: '2026-12-24',
