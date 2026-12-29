@@ -7,6 +7,7 @@ import { BlogArticleHeader } from './SiteHeader';
 import { getReferral } from '../data/referrals';
 import { allPosts, getPostByPath } from '../data/posts';
 import { GUIDE_LINKS, isGuideLink } from '../data/guides';
+import { hasGuidePartnerTools } from '../data/guidePartnerTools';
 import SubscribeForm from './SubscribeForm';
 
 function BlogNavPortal() {
@@ -88,7 +89,8 @@ function pickKeepReading(pathname) {
 export default function BlogPostFooter() {
   const { pathname } = useLocation();
   const picks = pickKeepReading(pathname);
-  const postReferral = getReferral({ slot: 7, pool: 'all' });
+  const hideRotatingReferral = hasGuidePartnerTools(pathname);
+  const postReferral = hideRotatingReferral ? null : getReferral({ slot: 7, pool: 'all' });
 
   return (
     <>

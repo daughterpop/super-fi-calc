@@ -1,5 +1,6 @@
 import React from 'react';
 import BlogPostFooter from '../components/BlogPostFooter';
+import GuideToolsWeUse from '../components/GuideToolsWeUse';
 
 export default function ShouldCatholicsTitheOnGrossOrNet() {
   return (
@@ -61,6 +62,8 @@ export default function ShouldCatholicsTitheOnGrossOrNet() {
         <p className="text-lg font-medium text-gray-800 mt-10">
           Ability is measured by what remains after the gift, not by the line on the paystub you started from.
         </p>
+
+        <GuideToolsWeUse partnerIds={['daffy', 'monarch']} />
 
         <BlogPostFooter />
       </div>

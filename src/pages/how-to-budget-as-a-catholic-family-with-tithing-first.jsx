@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import BlogPostFooter from '../components/BlogPostFooter';
+import GuideToolsWeUse from '../components/GuideToolsWeUse';
 
 export default function HowToBudgetAsACatholicFamilyWithTithingFirst() {
   return (
@@ -121,6 +122,8 @@ export default function HowToBudgetAsACatholicFamilyWithTithingFirst() {
           Give first. Protect the household. Build the surplus that serves love.
         </p>
         <p className="text-gray-700 font-medium mt-6">– Dustin</p>
+
+        <GuideToolsWeUse partnerIds={['monarch', 'rakuten']} />
 
         <BlogPostFooter />
       </div>

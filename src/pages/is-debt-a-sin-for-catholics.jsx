@@ -1,5 +1,6 @@
 import React from 'react';
 import BlogPostFooter from '../components/BlogPostFooter';
+import GuideToolsWeUse from '../components/GuideToolsWeUse';
 
 export default function IsDebtASinForCatholics() {
   return (
@@ -63,6 +64,8 @@ export default function IsDebtASinForCatholics() {
         <p className="text-lg font-medium text-gray-800 mt-10">
           Pay what you contracted. Do not contract what you cannot pay.
         </p>
+
+        <GuideToolsWeUse partnerIds={['monarch']} />
 
         <BlogPostFooter />
       </div>

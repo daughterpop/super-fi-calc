@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import BlogPostFooter from '../components/BlogPostFooter';
+import GuideToolsWeUse from '../components/GuideToolsWeUse';
 
 export default function BuildingAnEmergencyFundWithoutNeglectingTheTithe() {
   return (
@@ -109,6 +110,8 @@ export default function BuildingAnEmergencyFundWithoutNeglectingTheTithe() {
           Keep the tithe, fill the buffer, and let the cash serve both prudence and love.
         </p>
         <p className="text-gray-700 font-medium mt-6">– Dustin</p>
+
+        <GuideToolsWeUse partnerIds={['wealthfront', 'monarch']} />
 
         <BlogPostFooter />
       </div>
