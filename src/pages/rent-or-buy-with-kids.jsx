@@ -18,14 +18,14 @@ export default function RentOrBuyWithKids() {
         </p>
 
         <p className="mb-6">
-          The typical U.S. homeowner stayed put for 12 years in 2025, according to Redfin. That length is long enough for most purchase costs to be recovered, but a family that already knows it will relocate for school or work in three years is better off renting.
+          The typical U.S. homeowner stays put for about 11.8 years, according to Redfin. That length is long enough for most purchase costs to be recovered, but a family that already knows it will relocate for school or work in three years is better off renting.
         </p>
 
         <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
           What changes with the length of the stay
         </h2>
         <p className="mb-6">
-          Buying locks in a monthly payment and builds equity, but it also carries closing costs, maintenance, and the risk of a local price drop. Renting keeps the household free to leave and usually has a lower monthly outlay in high-price markets, yet the rent payment never becomes ownership. Redfin’s 2025 median tenure of 12 years means the average buyer does stay long enough for the equity path to matter. A household that is already counting the months until the next parish or the next job does not have that runway.
+          Buying locks in a monthly payment and builds equity, but it also carries closing costs, maintenance, and the risk of a local price drop. Renting keeps the household free to leave and usually has a lower monthly outlay in high-price markets, yet the rent payment never becomes ownership. Redfin’s median tenure of 11.8 years means the average buyer does stay long enough for the equity path to matter. A household that is already counting the months until the next parish or the next job does not have that runway.
         </p>
         <p className="mb-6">
           The <a href="/calculators/rent-vs-buy" className="text-blue-700 hover:underline font-medium">rent-versus-buy calculator</a> takes the local rent, the purchase price, the down payment, the mortgage rate, and the expected years of occupancy. I enter the numbers for the specific neighborhood and the years we actually expect to remain; the result shows which path leaves more money after the stay ends.
